@@ -1,1 +1,1 @@
-Welcome to the EcosystemSimulation wiki!
+Welcome to the EcosystemSimulation theme wiki!
